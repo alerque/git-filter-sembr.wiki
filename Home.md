@@ -1,4 +1,8 @@
-#
+# Desired features
+
+* [ ] Minimal dependencies / installation fuss across platforms
+* [ ] Multi lingual (via cli arg or meta data block parsing)
+* [ ] Reversible action (smudge/clear flop)
 
 # Links
 
